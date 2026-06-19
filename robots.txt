@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://ductsenfgn.github.io/ssl-ysb-com/sitemap.xml
